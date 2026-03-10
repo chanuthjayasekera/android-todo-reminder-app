@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Professional palette -->
+    <color name="colorPrimary">#FF1B2A41</color>
+    <color name="colorOnPrimary">#FFFFFFFF</color>
+    <color name="colorSecondary">#FF1F7A8C</color>
+    <color name="colorOnSecondary">#FFFFFFFF</color>
+    <color name="colorTertiary">#FFB23A48</color>
+    <color name="colorOnTertiary">#FFFFFFFF</color>
+
+    <color name="colorBackground">#FFF7F9FB</color>
+    <color name="colorOnBackground">#FF0D1B2A</color>
+    <color name="colorSurface">#FFFFFFFF</color>
+    <color name="colorOnSurface">#FF0D1B2A</color>
+
+    <color name="mainBackgroundColor">@color/colorBackground</color>
+</resources>
